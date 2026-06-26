@@ -1,0 +1,6 @@
+{
+  "name": "Infinity QR",
+  "description": "Fast, secure QR and Barcode Scanner and Generator with beautiful Material You UI, complete history, favorites, and custom code generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
